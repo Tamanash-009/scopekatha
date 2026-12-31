@@ -4,7 +4,7 @@
 
 ScopeKatha brings a brief, recorded external approvals, approved scope additions, an exact INR milestone plan, operator-entered receipt history and an explicit client-document export into one workflow. This is a functioning local-first engineering release, not a payment processor, contract signature tool, tax invoice system, or client portal.
 
-**Release status:** source package and reproducible local static build; public GitHub repository and Vercel deployment are pending the normal account release queue. No live URL is implied.
+**Live demo:** [Open scopekatha](https://scopekatha.vercel.app/) · Public portfolio demonstration, static PWA with fictional data. The source and local setup are available below.
 
 ![Actual desktop preview — fictional demo](docs/overview.png)
 
