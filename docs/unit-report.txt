@@ -1,0 +1,36 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> scopekatha@1.0.0 test
+> node --test tests/model.test.mjs
+
+✔ integer exact split including round-off (9.134414ms)
+✔ INR parser rejects negative, exponent, extra decimal, grouping (1.460406ms)
+✔ zero allowed only explicitly (0.67824ms)
+✔ date validated and due order enforced (4.863932ms)
+✔ draft has no milestones or client snapshot (1.404491ms)
+✔ draft approval requires explicit outside confirmation and evidence (1.400123ms)
+✔ approved baseline locks and schedules exactly (1.252065ms)
+✔ pending and declined additions do not alter scope or payment plan (2.110074ms)
+✔ approved additions create exact independent milestones; cannot repeat approval (1.437283ms)
+✔ changes need approved baseline (7.340129ms)
+✔ zero-fee approved addition changes revision without fake payment (3.283462ms)
+✔ receipt needs outside verification, private reference and approved milestone (1.838134ms)
+✔ receipt double submit and overpayment rejected (2.569865ms)
+✔ void retains history and restores balance (13.200723ms)
+✔ acceptance is revision-specific and history saved (6.6077ms)
+✔ public snapshot excludes private label, notes, evidence, receipts and pending records (7.959493ms)
+✔ receipt snapshot excludes private reference and claims (110.658869ms)
+✔ output literal escaping, CSP, no scripts or links (5.332461ms)
+✔ review URLs reject unsafe protocol, credentials and query/fragment (1.395264ms)
+✔ import canonicalizes unknown extra fields (1.632258ms)
+✔ import rejects corrupt amounts, duplicate IDs, invalid active project and forged unverified receipt (1.677874ms)
+✔ demo clearly identified and has valid private backup (4.09882ms)
+✔ exact INR 12k/70-30 case: pending then declined +2k/+2-day request preserves original; separately approved request extends schedule without rewriting receipt or export leakage (15.533644ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1432.259845

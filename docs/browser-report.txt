@@ -1,0 +1,49 @@
+PASS 01 first-run guide
+PASS 02 fictional demo clearly labeled
+PASS 03 approved total from demo baseline
+PASS 04 manually verified demo advance
+PASS 05 remaining final milestone
+PASS 06 locked baseline in UI
+PASS 07 no approved baseline edit form
+PASS 08 request pending
+PASS 09 change now approved
+PASS 10 approved change increases total
+PASS 11 remaining value includes added scope
+PASS 12 change has independent advance milestone
+PASS 13 overpayment rejected in UI
+PASS 14 partial receipt adds to received
+PASS 15 outstanding recalculation
+PASS 16 receipt download omits private ref and disclaims bank
+PASS 17 void history retained
+PASS 18 void restores outstanding amount
+PASS 19 acceptance tied to revision
+PASS 20 pending change not included in preview
+PASS 21 pending change does not invalidate acceptance
+PASS 22 approved addition invalidates prior acceptance
+PASS 23 approved addition shown in preview
+PASS 24 client artifact allowlist and inactive HTML
+PASS 25 blank workspace created
+PASS 26 invalid draft date rejected
+PASS 27 valid draft saved
+PASS 28 draft distinct from approved document
+PASS 29 hostile project title rendered inert
+PASS 30 draft document escaped and watermarked
+PASS 31 new workspace approved
+PASS 32 existing fictional project preserved
+PASS 33 private backup includes separate workspaces
+PASS 34 invalid backup rejected without loss
+PASS 35 invalid backup leaves workspaces intact
+PASS 36 valid backup confirmed and restored
+PASS 37 restored project count
+PASS 38 offline cached reload
+PASS 39 offline persisted exact money
+PASS 40 real offline receipt mutation
+PASS 41 cross-tab change detected
+PASS 42 stale approved document export rejected
+PASS 43 no browser JS errors
+PASS 44 no off-origin requests
+PASS 45 mobile 390px overview fits
+PASS 46 all mobile navigation controls visible without horizontal scroll
+PASS 47 mobile client document fits
+PASS 48 install guide fallback
+PASS: 48 actual Chromium checks

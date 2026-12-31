@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" role="img" aria-label="ScopeKatha architecture: local user interface passes data through validated domain model; local storage and private backup; public allowlist exports only approved scope and milestones.">
+ <rect width="1100" height="610" rx="24" fill="#f4f1e8"/>
+ <g font-family="system-ui, sans-serif" fill="#202c25">
+ <text x="46" y="55" font-size="19" font-weight="700" letter-spacing="2" fill="#205c48">SCOPEKATHA / ARCHITECTURE</text>
+ <text x="46" y="92" font-size="29" font-weight="600">One local boundary. Two different document paths.</text>
+ <rect x="45" y="114" width="1010" height="445" rx="20" fill="#fcfaf5" stroke="#a8b9a5" stroke-dasharray="8 5"/>
+ <text x="65" y="146" font-size="13" font-weight="700" fill="#59675d">BROWSER / SAME ORIGIN</text>
+ <g stroke-width="1.2" stroke="#b4bdab">
+ <rect x="80" y="168" width="245" height="92" rx="13" fill="#dce9d8"/>
+ <rect x="428" y="168" width="245" height="92" rx="13" fill="#205c48"/>
+ <rect x="775" y="168" width="240" height="92" rx="13" fill="#e9e8da"/>
+ <rect x="80" y="320" width="245" height="92" rx="13" fill="#f4e4d6"/>
+ <rect x="428" y="320" width="245" height="92" rx="13" fill="#dce9d8"/>
+ <rect x="775" y="320" width="240" height="92" rx="13" fill="#fcfaf5"/>
+ <rect x="428" y="456" width="245" height="78" rx="13" fill="#205c48"/>
+ </g>
+ <g text-anchor="middle"><text x="202" y="201" font-size="17" font-weight="700">Browser interface</text><text x="202" y="224" font-size="13">Forms, review &amp; preview</text><text x="202" y="242" font-size="12">app.mjs / HTML / CSS</text>
+ <g fill="#fffdf5"><text x="550" y="201" font-size="17" font-weight="700">Pure domain model</text><text x="550" y="224" font-size="13">Validation and state transitions</text><text x="550" y="242" font-size="12">model.mjs / integer paise</text></g>
+ <text x="895" y="201" font-size="17" font-weight="700">Local collection</text><text x="895" y="224" font-size="13">LocalStorage schema 1</text><text x="895" y="242" font-size="12">No server or auth</text>
+ <text x="202" y="353" font-size="17" font-weight="700">Private backup</text><text x="202" y="376" font-size="13">All records + references</text><text x="202" y="394" font-size="12">Validated JSON import</text>
+ <text x="550" y="353" font-size="17" font-weight="700">Safe public DTO</text><text x="550" y="376" font-size="13">Approved scope &amp; milestones</text><text x="550" y="394" font-size="12">No internal references</text>
+ <text x="895" y="353" font-size="17" font-weight="700">Static app cache</text><text x="895" y="376" font-size="13">Same-origin service worker</text><text x="895" y="394" font-size="12">Offline app shell only</text>
+ <g fill="#fffdf5"><text x="550" y="486" font-size="16" font-weight="700">Explicit review + export</text><text x="550" y="510" font-size="13">Escaped HTML / local file</text></g>
+ </g>
+ <g stroke="#205c48" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M325 214h93"/><path d="M673 214h92"/><path d="M550 260v50"/><path d="M550 412v34"/><path d="M895 260v23H202v27"/></g>
+ <text x="70" y="589" font-size="13" fill="#59675d">No payment processing, tracking, user identity, remote document service or automatic communication.</text>
+ </g>
+ <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#205c48"/></marker></defs>
+</svg>

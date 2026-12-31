@@ -1,0 +1,20 @@
+PASS 01 baseline total and outstanding ₹12,000
+PASS 02 original advance allocated
+PASS 03 ₹8,400 manual receipt and ₹3,600 balance
+PASS 04 pending +₹2,000/+2 working days preserves baseline and receipt object
+PASS 05 pending fee excluded from ledger
+PASS 06 pending addition and due date excluded from exported brief
+PASS 07 declined record retained without touching original
+PASS 08 declined fee excluded from ledger
+PASS 09 declined addition and due date excluded from exported brief
+PASS 10 replacement pending does not alter original records
+PASS 11 approval creates separate record, original baseline and receipt identical
+PASS 12 approved totals ₹14,000 / ₹8,400 received / ₹5,600 outstanding
+PASS 13 approved addition has separate advance and final
+PASS 14 independent approved milestone ₹1,400 and ₹600
+PASS 15 original final date remains and separate change due date appears
+PASS 16 approved addition and separate manual schedule documented
+PASS 17 declined and pending additions absent from client document
+PASS 18 private verification references excluded from client document
+PASS 19 original baseline and receipt byte-equivalent after every transition
+PASS: 19 exact-case Chromium checks

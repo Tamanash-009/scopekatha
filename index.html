@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f1e8"><meta name="description" content="Offline-first project scope and milestone workspace for independent web creators.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>ScopeKatha — Work agreed. Work delivered.</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<div id="loading" class="loading" aria-live="polite"><img src="assets/icon.svg" alt="" width="75" height="75"><div>ScopeKatha</div><small>Opening your local workspace</small></div>
+<div class="shell" id="shell" hidden>
+ <aside class="rail">
+   <a class="brand" href="#overview"><img src="assets/icon.svg" alt="" width="45" height="45"><span><strong>ScopeKatha</strong><small>Independent studio desk</small></span></a>
+   <div class="project-picker"><label for="projects">WORKSPACE</label><select id="projects" aria-label="Choose workspace"></select><button type="button" id="newProject" class="small ghost">＋ New workspace</button></div>
+   <nav aria-label="Workspace navigation" id="nav">
+    <button data-tab="overview"><span class="navicon">⌂</span> Overview</button>
+    <button data-tab="scope"><span class="navicon">▤</span> Brief &amp; scope</button>
+    <button data-tab="changes"><span class="navicon">⇄</span> Change requests</button>
+    <button data-tab="ledger"><span class="navicon">₹</span> Milestones &amp; receipts</button>
+    <button data-tab="share"><span class="navicon">↗</span> Client documents</button>
+   </nav>
+   <div class="rail-foot"><div class="local"><span class="dot"></span> On-device storage</div><button id="help" class="small ghost">Guide &amp; data</button></div>
+ </aside>
+ <main id="main" tabindex="-1">
+  <header class="top"><div class="crumb">STUDIO OPERATIONS <span> / </span><strong id="crumb">Overview</strong></div><div class="header-actions"><span id="network" class="pill">Local</span><button id="install" class="small ghost">Install app</button></div></header>
+  <div id="status" role="status" aria-live="polite"></div>
+  <div id="error" class="error" role="alert" hidden></div>
+  <section id="view"></section>
+  <footer class="page-foot">ScopeKatha · private local workspace · not a bank, tax invoice, or signature service.</footer>
+ </main>
+</div>
+<dialog id="dialog" aria-labelledby="dialogHeading"><form id="dialogForm"><div id="dialogContent"></div><div class="dialog-actions"><button type="button" class="ghost" id="dialogCancel">Cancel</button><button class="primary" type="submit" id="dialogSubmit">Save</button></div></form></dialog>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
